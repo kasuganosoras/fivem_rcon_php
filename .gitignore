@@ -1,0 +1,43 @@
+# 编译生成的二进制文件
+*.so
+*.la
+*.lo
+*.o
+.libs/
+modules/
+
+# 配置与构建产生的文件 (由 phpize 和 configure 生成)
+Makefile
+Makefile.fragments
+Makefile.objects
+config.h
+config.h.in
+config.log
+config.status
+config.nice
+configure
+configure.ac
+aclocal.m4
+autom4te.cache/
+install-sh
+missing
+mkinstalldirs
+libtool
+run-tests.php
+include/
+build/
+
+# 测试产生的临时文件
+*.diff
+*.exp
+*.log
+*.out
+*.php.tmp
+tmp-php.ini
+
+# 编辑器与系统文件
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.dep
